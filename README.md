@@ -1,5 +1,7 @@
 # Delta Finance
 
+> **Página de apresentação:** [layse-soc.github.io/delta-finance](https://layse-soc.github.io/delta-finance/)
+
 App pessoal de finanças que uso para controlar gastos e receitas falando ou escrevendo em português, sem precisar preencher formulários.
 
 ## O que é
